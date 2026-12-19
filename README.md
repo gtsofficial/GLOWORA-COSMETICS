@@ -20,7 +20,7 @@ Visit the store: https://gtsofficial.github.io/GLOWORA-COSMETICS/
 
 ## 📸 Project Preview
 
-<!-- Add a screenshot of your website here -->
+![Glowora Cosmetics Preview](glowora-preview.png)
 
 ## 📚 What I Learned
 
